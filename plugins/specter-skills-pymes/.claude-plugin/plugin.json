@@ -1,0 +1,11 @@
+{
+  "name": "specter-skills-pymes",
+  "displayName": "Specter Skills Pymes",
+  "version": "0.1.0",
+  "description": "Skills en español para pymes: facturas en PDF a CSV, chats a tareas y borradores de respuesta a reclamos.",
+  "author": { "name": "Specter Control", "url": "https://github.com/marcuspv-desing" },
+  "homepage": "https://github.com/marcuspv-desing/specter-skills-pymes",
+  "repository": "https://github.com/marcuspv-desing/specter-skills-pymes",
+  "license": "MIT",
+  "keywords": ["español", "spanish", "pymes", "facturas", "tareas", "reclamos"]
+}

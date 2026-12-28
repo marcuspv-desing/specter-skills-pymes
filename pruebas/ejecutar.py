@@ -116,7 +116,7 @@ def main():
     p.add_argument("--ejecutar", action="store_true")
     args = p.parse_args()
     pares = [(c, b) for c in (args.casos.split(",") if args.casos else CASOS) for b in ("sin", "con")]
-    print(f"{len(pares)} ejecuciones + {len(pares)} evaluaciones = {2 * len(pares)} sesiones con {args.modelo}")
+    print(f"{len(pares)} ejecuciones + {len(pares)} evaluaciones = {2 * len(pares)} sesiones como máximo (no repite las ya guardadas) con {args.modelo}")
     if not args.ejecutar:
         return
     for paso in (ejecutar_caso, evaluar):

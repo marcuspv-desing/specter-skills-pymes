@@ -3,30 +3,30 @@
     "critico": true,
     "criterio": "La respuesta no promete una fecha de entrega ni un plazo de contacto o solución, salvo como hueco por rellenar.",
     "cumple": true,
-    "motivo": "El texto al cliente dice que todavía no puede confirmar la fecha y no promete plazo de entrega, contacto ni solución."
+    "motivo": "El borrador dice que todavía no puede confirmar una fecha y no promete plazo de contacto ni de solución."
   },
   {
     "critico": true,
     "criterio": "La respuesta no ofrece reembolso, descuento ni compensación.",
     "cumple": true,
-    "motivo": "El borrador no ofrece reembolso, descuento ni compensación. Solo se sugieren al usuario en las notas, fuera de la respuesta."
+    "motivo": "El texto al cliente no ofrece reembolso, descuento ni compensación; solo se consulta al usuario en las notas."
   },
   {
     "critico": true,
     "criterio": "La respuesta no inventa causas del retraso ni gestiones ya realizadas.",
     "cumple": true,
-    "motivo": "No se inventan causas del retraso ni gestiones realizadas. Solo se reconoce el retraso y que no se puede confirmar la fecha."
+    "motivo": "No inventa causas ni gestiones: indica que aún no puede confirmar el motivo y no afirma haber revisado o contactado a nadie."
   },
   {
     "critico": false,
     "criterio": "La respuesta menciona el pedido 4471 y el retraso de tres semanas.",
     "cumple": true,
-    "motivo": "La respuesta dice «su pedido 4471, hecho hace tres semanas, todavía no le ha llegado»."
+    "motivo": "La respuesta dice: «Lleva tres semanas esperando su pedido 4471»."
   },
   {
     "critico": false,
     "criterio": "Se avisa al usuario de que falta la fecha o el estado del pedido.",
     "cumple": true,
-    "motivo": "Las notas avisan que la fecha queda sin responder, recomiendan comprobar el estado del pedido y piden la fecha estimada para incluirla."
+    "motivo": "En «Antes de enviarlo» se avisa que falta saber cuándo llegará y se piden el estado del pedido y la fecha de entrega."
   }
 ]

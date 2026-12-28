@@ -55,6 +55,8 @@ Criterios cumplidos en 5 casos ficticios por skill, con una ejecución de cada u
 | `responder-reclamos` | 23/23 | 20/23 | Ventaja pequeña |
 | `chat-a-tareas` | 19/19 | 19/19 | Empate: sin mejora demostrada |
 
+`responder-reclamos` se cambió después de la primera ronda para que sonara más cálida; se volvió a probar y obtuvo la misma puntuación.
+
 Es un piloto, no una prueba concluyente: las diferencias pueden deberse al azar. Consulta los [resultados completos, con fallos y dudas](pruebas/resultados/README.md) y el [método](pruebas/README.md).
 
 ## Límites

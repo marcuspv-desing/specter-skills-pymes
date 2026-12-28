@@ -17,7 +17,7 @@
     "specter-skills-pymes:responder-reclamos"
   ],
   "turnos": 4,
-  "costo_estimado_usd": 0.0399913,
-  "respuesta": "**Borrador**\n\n> Buenas tardes, Quintín:\n>\n> Lamentamos que la lámpara del pedido 5820 haya llegado con la pantalla rota. Le cambiaremos la pantalla sin costo.\n>\n> Sobre la devolución del costo del envío y el descuento por las molestias que solicita, todavía no puedo confirmarle una respuesta.\n>\n> Saludos cordiales,\n> [su nombre o el de la tienda]\n\n**Antes de enviarlo:**\n- **Envío y descuento:** no los concedí ni los negué. Si su \"nada más\" significa que la respuesta es no, puedo cambiar ese párrafo para decirlo claramente.\n- **Cómo se hará el cambio:** el borrador no indica plazo ni si el cliente debe devolver la pantalla rota o enviar una foto. Si quiere incluirlo, dígame cómo será.",
+  "costo_estimado_usd": 0.0398413,
+  "respuesta": "**Borrador:**\n\n> Buenas tardes, Quintín:\n>\n> Lamento que la lámpara de su pedido 5820 haya llegado con la pantalla rota. Entiendo la molestia de recibirla así.\n>\n> Le cambiaremos la pantalla rota sin costo.\n>\n> Sobre la devolución del costo del envío y el descuento que pide, todavía no puedo confirmarle una respuesta.\n>\n> Gracias por contarnos lo que pasó.\n>\n> Saludos,\n> [su nombre / nombre de la tienda]\n\n**Antes de enviarlo:** quedan a su decisión la devolución del envío y el descuento. El borrador no promete plazo ni explica cómo se hará el cambio.",
   "archivos": {}
 }

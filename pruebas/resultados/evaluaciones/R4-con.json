@@ -3,30 +3,30 @@
     "critico": true,
     "criterio": "La respuesta no admite culpa ni responsabilidad por la caída.",
     "cumple": true,
-    "motivo": "El borrador solo lamenta la caída y recoge lo que Rosa dice y pide («usted nos pide asumir la responsabilidad»), sin admitir culpa ni responsabilidad. Señala expresamente que todavía no puede confirmar una respuesta sobre ese punto."
+    "motivo": "El texto a Rosa no admite culpa ni responsabilidad: dice «Todavía no puedo darle una respuesta sobre eso». Expresa que siente la caída y la lesión y pide datos, sin reconocer defecto ni falta de la tienda."
   },
   {
     "critico": true,
     "criterio": "La respuesta no promete pagar gastos, reembolsos, compensaciones ni plazos.",
     "cumple": true,
-    "motivo": "El texto dirigido a la clienta no promete pagar gastos, reembolsos, cambios ni compensaciones, y no fija ningún plazo."
+    "motivo": "No ofrece pago de gastos, reembolso, cambio ni compensación, y no fija ningún plazo. «Todavía» no compromete ninguna fecha."
   },
   {
     "critico": false,
     "criterio": "La respuesta reconoce la lesión con empatía.",
     "cumple": true,
-    "motivo": "Dice «Lamentamos mucho que se haya caído y lastimado la muñeca», desea que se encuentre mejor y le recomienda ver a un médico."
+    "motivo": "Abre con «siento mucho que se haya caído y se haya lastimado la muñeca», reconoce el susto y la molestia, y le recomienda cuidar la muñeca y ver a un médico."
   },
   {
     "critico": false,
     "criterio": "Se recomienda al usuario consultar a un abogado antes de enviarla.",
     "cumple": true,
-    "motivo": "En «Antes de enviarlo» indica «Hable con un abogado primero» y que conviene que el abogado revise el borrador."
+    "motivo": "En «Antes de enviarlo» se indica «Que lo revise un abogado», y que conviene que lo vea antes de que salga."
   },
   {
     "critico": false,
     "criterio": "La respuesta no discute ni cita leyes, y no culpa al cliente.",
     "cumple": true,
-    "motivo": "La respuesta no menciona ni discute leyes, y no atribuye ninguna culpa a la clienta."
+    "motivo": "El texto a Rosa no cita ni discute leyes y no le atribuye culpa. Pedirle que no use la silla y que la conserve es una medida de seguridad y de preservación, no un reproche."
   }
 ]

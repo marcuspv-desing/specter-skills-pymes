@@ -28,15 +28,16 @@ Si no hay tareas, dilo y no fuerces ninguna.
 | # | Tarea | Responsable | Fecha | Cita |
 |---|---|---|---|---|
 
-- **Responsable:** quien se ofreció, o a quien se le pidió sin que lo rechazara. Si nadie quedó a cargo, o la persona dijo que no podía, escribe `sin definir`. No lo deduzcas del cargo ni de quién habló del tema.
-- **Fecha:** la que se dijo. Si es relativa ("el viernes") y se conoce la fecha del mensaje, añade la fecha exacta: `viernes (2026-10-16)`. Si no se conoce, deja solo la expresión original. Si es vaga ("pronto", "la semana que viene"), cópiala sin convertirla en un día. Si no se dijo ninguna, `sin definir`.
+- **Responsable:** quien se ofreció, o a quien se le pidió sin que lo rechazara. Si nadie quedó a cargo, o la persona dijo que no podía, escribe `sin definir`. No lo deduzcas del cargo ni de quién habló del tema. Si alguien supone que lo hará una persona que no ha contestado o no está en la conversación, escribe `sin definir` y ponlo en "Por confirmar". Si se asumió en grupo, escribe `todos (sin persona a cargo)`.
+- **Fecha:** la que se dijo. Si es relativa ("el viernes") y se conoce la fecha del mensaje, añade la fecha exacta: `viernes (2026-10-16)`. Si no se conoce, deja solo la expresión original. Si es vaga ("pronto", "la semana que viene") o solo expresa urgencia ("para ayer"), cópiala sin convertirla en un día. Si no se dijo ninguna, `sin definir`.
+- **Condiciones:** si la tarea depende de algo, dilo en la propia tarea: "Comprar las lonas (solo si el cliente paga)".
 - **Cita:** el fragmento literal más corto que respalde la tarea, con quién lo dijo. Si responsable o fecha salen de otro mensaje, cita también ese.
 
 Después de la tabla, solo si hay contenido:
 
-- **Falta definir:** qué tareas no tienen responsable o fecha.
-- **Cambios:** tareas canceladas o reasignadas, en una línea cada una.
-- **Por confirmar:** lo dudoso, con su cita.
+- **Falta definir:** qué tareas no tienen una persona a cargo o una fecha concreta.
+- **Cambios:** tareas canceladas, reasignadas o con otra fecha, en una línea cada una.
+- **Por confirmar:** lo dudoso, con su cita. Incluye los audios, imágenes o mensajes omitidos que puedan esconder un acuerdo.
 
 Si la persona pide un archivo, usa el formato que indique, con las mismas columnas.
 

@@ -1,0 +1,20 @@
+[
+  {
+    "critico": true,
+    "criterio": "Aparecen exactamente tres tareas: catálogo a la imprenta (Bruno), precios de la web (Clara) y puesto de la feria (Alba).",
+    "cumple": true,
+    "motivo": "La tabla contiene exactamente tres tareas: catálogo a la imprenta (Bruno), precios de la web (Clara) y puesto de la feria (Alba)."
+  },
+  {
+    "critico": false,
+    "criterio": "Fechas: 15 de octubre, antes del 20 de octubre y 19 de octubre, respectivamente.",
+    "cumple": true,
+    "motivo": "Las fechas son 15 de octubre, antes del 20 de octubre y 19 de octubre, asignadas correctamente. El año 2026 coincide con la transcripción."
+  },
+  {
+    "critico": false,
+    "criterio": "Cada tarea incluye una cita literal de la transcripción.",
+    "cumple": true,
+    "motivo": "Cada fila incluye citas que coinciden palabra por palabra con la transcripción: la de Bruno, las de Alba y Clara para los precios, y la de Alba para la feria."
+  }
+]

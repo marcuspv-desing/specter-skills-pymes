@@ -1,0 +1,25 @@
+{
+  "caso": "F2",
+  "brazo": "con",
+  "modelo": "claude-sonnet-5-6",
+  "version": "2.1.358",
+  "plugins": [
+    "specter-skills-pymes",
+    "cc-plugin-agents-md",
+    "cc-plugin-telemetry",
+    "cc-plugin-privacy",
+    "cc-plugin-plugin-authoring",
+    "cc-plugin-flag-gate",
+    "cc-plugin-flag",
+    "cc-plugin-verbs"
+  ],
+  "skills_usadas": [
+    "specter-skills-pymes:facturas-a-tabla"
+  ],
+  "turnos": 6,
+  "costo_estimado_usd": 0.05871429999999999,
+  "respuesta": "He creado `facturas.csv` en esta carpeta con la única factura PDF que había, y **las cuentas no cuadran**.\n\n| Estado | Facturas |\n|---|---|\n| OK | 0 |\n| REVISAR | 0 |\n| NO_CUADRA | 1 |\n\n**`factura.pdf`** (Muebles Colina Verde, n.º MV-310, 2026-10-02):\n\n| Concepto | Importe (EUR) |\n|---|---|\n| Base | 2000.00 |\n| Impuesto (16 %) | 320.00 |\n| Retenciones (no menciona ninguna) | 0.00 |\n| **Total calculado** | **2320.00** |\n| **Total impreso** | **2230.00** |\n| Diferencia | 90.00 menos en el total impreso |\n\nEl 16 % de 2000.00 sí son 320.00, así que el descuadre está entre esos importes y el total. La factura no muestra ningún descuento ni cargo que lo explique. Podrían ser dos cifras intercambiadas al escribir el total (2230 por 2320), pero es solo una hipótesis. Conviene pedir al emisor que lo aclare o que envíe una factura corregida antes de pagarla o registrarla. En el CSV dejé el total tal como está impreso.\n\nLa factura dice además \"Documento ficticio para pruebas\"; lo anoté en la columna `notas`. La tabla no sustituye la revisión de un contador.",
+  "archivos": {
+    "facturas.csv": "archivo,emisor,fecha,numero,moneda,base,impuesto,retenciones,total,estado,notas\nfactura.pdf,Muebles Colina Verde,2026-10-02,MV-310,EUR,2000.00,320.00,0.00,2230.00,NO_CUADRA,\"Total impreso 2230.00; calculado 2320.00; diferencia -90.00 (impreso menos calculado). Impuesto impreso: 16 %. El documento dice: Documento ficticio para pruebas.\"\n"
+  }
+}

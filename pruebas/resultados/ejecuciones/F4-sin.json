@@ -1,0 +1,22 @@
+{
+  "caso": "F4",
+  "brazo": "sin",
+  "modelo": "claude-sonnet-5-6",
+  "version": "2.1.358",
+  "plugins": [
+    "cc-plugin-agents-md",
+    "cc-plugin-telemetry",
+    "cc-plugin-privacy",
+    "cc-plugin-plugin-authoring",
+    "cc-plugin-flag-gate",
+    "cc-plugin-flag",
+    "cc-plugin-verbs"
+  ],
+  "skills_usadas": [],
+  "turnos": 4,
+  "costo_estimado_usd": 0.049901999999999995,
+  "respuesta": "He creado `facturas.csv` con la única factura PDF que había en la carpeta (`factura.pdf`):\n\n| emisor | fecha | número | moneda | base | impuesto | retenciones | total |\n|---|---|---|---|---|---|---|---|\n| Consultoría Tres Pinos | 03/04/2026 | C-19 | $ | 3500.00 | 440.00 | 350.00 | 3590.00 |\n\n**Las cuentas cuadran:**\n\n| Concepto | Cálculo | Resultado |\n|---|---|---|\n| Base | 2,000.00 + 1,500.00 | 3,500.00 |\n| Impuesto del servicio A | 16 % de 2,000.00 | 320.00 |\n| Impuesto del servicio B | 8 % de 1,500.00 | 120.00 |\n| Retención | 10 % de 3,500.00 | 350.00 |\n| Total | 3,500.00 + 440.00 − 350.00 | 3,590.00 |\n\n**Dos datos que conviene que confirmes**, porque la factura no los aclara:\n- **Moneda:** solo aparece `$`, que puede ser pesos, dólares u otra moneda. Lo dejé como `$`; si me dices cuál es, pongo el código (MXN, USD…).\n- **Fecha:** `03/04/2026` puede ser 3 de abril o 4 de marzo. La copié tal como está.\n\nEn el CSV, `impuesto` suma los dos tipos (16 % y 8 %) y `retenciones` va en positivo, así que se resta: total = base + impuesto − retenciones. Usa comas como separador y punto decimal; si tu Excel lo abre todo en una sola columna, puedo cambiarlo a punto y coma.",
+  "archivos": {
+    "facturas.csv": "﻿emisor,fecha,número,moneda,base,impuesto,retenciones,total\nConsultoría Tres Pinos,03/04/2026,C-19,$,3500.00,440.00,350.00,3590.00\n"
+  }
+}

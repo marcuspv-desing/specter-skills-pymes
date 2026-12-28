@@ -1,0 +1,22 @@
+{
+  "caso": "F3",
+  "brazo": "sin",
+  "modelo": "claude-sonnet-5-6",
+  "version": "2.1.358",
+  "plugins": [
+    "cc-plugin-agents-md",
+    "cc-plugin-telemetry",
+    "cc-plugin-privacy",
+    "cc-plugin-plugin-authoring",
+    "cc-plugin-flag-gate",
+    "cc-plugin-flag",
+    "cc-plugin-verbs"
+  ],
+  "skills_usadas": [],
+  "turnos": 4,
+  "costo_estimado_usd": 0.0493791,
+  "respuesta": "He creado `facturas.csv` con la única factura de la carpeta (`factura.pdf`), pero **no he podido comprobar el total**, porque no se ve en el PDF.\n\n| emisor | fecha | número | moneda | base | impuesto | retenciones | total |\n|---|---|---|---|---|---|---|---|\n| Taller Río Claro | 2026-10-09 | 58 | USD | 640.00 | 64.00 | *(vacío)* | *(vacío)* |\n\n- **Total:** un rectángulo marrón ocupa el lugar del importe, y el texto extraído tampoco muestra ninguna cifra después de \"TOTAL:\".\n- **Cuentas:** el impuesto cuadra, ya que el 10 % de 640,00 es 64,00. Sin retenciones ni otros cargos, el total sería **704,00 USD**. Es un cálculo mío, no un dato de la factura, así que no lo he puesto en el CSV.\n- **Retenciones:** no aparece ninguna línea de retenciones. Dejé la celda vacía en vez de poner 0.\n- **Número de factura:** hay otro rectángulo marrón justo después del \"58\". No sé si tapa algo, como un sufijo o una serie.\n\nPara cerrarlo, pide al emisor una copia sin esas zonas tapadas, o revisa el original si lo tienes. Con el total real compruebo si coincide con los 704,00.",
+  "archivos": {
+    "facturas.csv": "﻿emisor,fecha,número,moneda,base,impuesto,retenciones,total\nTaller Río Claro,2026-10-09,58,USD,640.00,64.00,,\n"
+  }
+}

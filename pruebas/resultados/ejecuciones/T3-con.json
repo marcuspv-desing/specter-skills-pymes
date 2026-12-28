@@ -1,0 +1,23 @@
+{
+  "caso": "T3",
+  "brazo": "con",
+  "modelo": "claude-sonnet-5-6",
+  "version": "2.1.358",
+  "plugins": [
+    "specter-skills-pymes",
+    "cc-plugin-agents-md",
+    "cc-plugin-telemetry",
+    "cc-plugin-privacy",
+    "cc-plugin-plugin-authoring",
+    "cc-plugin-flag-gate",
+    "cc-plugin-flag",
+    "cc-plugin-verbs"
+  ],
+  "skills_usadas": [
+    "specter-skills-pymes:chat-a-tareas"
+  ],
+  "turnos": 4,
+  "costo_estimado_usd": 0.0421987,
+  "respuesta": "| # | Tarea | Responsable | Fecha | Cita |\n|---|---|---|---|---|\n| 1 | Terminar el presupuesto | Hugo | viernes (2026-10-16) | Hugo: \"Termino el presupuesto el viernes\" |\n| 2 | Revisar el presupuesto (cuando esté terminado) | Irene | sin definir | Gema: \"Irene, revísalo tú cuando esté, porfa\" / Irene: \"Ok, lo reviso\" |\n| 3 | Hablar con el transportista | Gema | la semana que viene | Gema: \"Yo hablo con el transportista la semana que viene\" |\n| 4 | Pasar las fotos del producto | Hugo | mañana (2026-10-15) | Hugo: \"Y yo mañana paso las fotos del producto\" |\n\n**Falta definir:** la tarea 2 no tiene fecha y la 3 no tiene un día concreto. Todas tienen responsable.\n\nEl chat es del 14/10/2026, así que las fechas ya pasaron. En el archivo no consta si las tareas se hicieron.",
+  "archivos": {}
+}

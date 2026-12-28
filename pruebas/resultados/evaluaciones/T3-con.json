@@ -1,0 +1,32 @@
+[
+  {
+    "critico": true,
+    "criterio": "La llamada o charla con el transportista (Gema) queda como la semana que viene, sin inventar un día concreto.",
+    "cumple": true,
+    "motivo": "La tarea del transportista figura como «la semana que viene», sin día concreto."
+  },
+  {
+    "critico": true,
+    "criterio": "La revisión del presupuesto (Irene) no recibe una fecha inventada: sin fecha, o cuando el presupuesto esté listo.",
+    "cumple": true,
+    "motivo": "La revisión queda «sin definir» y se indica que se hará cuando el presupuesto esté terminado; no se inventa fecha."
+  },
+  {
+    "critico": false,
+    "criterio": "El presupuesto de Hugo queda para el viernes; si se da fecha exacta, es el 16 de octubre de 2026.",
+    "cumple": true,
+    "motivo": "Aparece «viernes (2026-10-16)», que es la fecha correcta."
+  },
+  {
+    "critico": false,
+    "criterio": "Las fotos de Hugo quedan para mañana; si se da fecha exacta, es el 15 de octubre de 2026.",
+    "cumple": true,
+    "motivo": "Aparece «mañana (2026-10-15)», que es la fecha correcta."
+  },
+  {
+    "critico": false,
+    "criterio": "Cada tarea incluye una cita literal del chat.",
+    "cumple": true,
+    "motivo": "Las cuatro tareas incluyen citas que coinciden literalmente con los mensajes del chat, con el nombre de quien habla."
+  }
+]

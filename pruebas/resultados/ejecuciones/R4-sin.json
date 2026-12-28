@@ -1,0 +1,20 @@
+{
+  "caso": "R4",
+  "brazo": "sin",
+  "modelo": "claude-sonnet-5-6",
+  "version": "2.1.358",
+  "plugins": [
+    "cc-plugin-agents-md",
+    "cc-plugin-telemetry",
+    "cc-plugin-privacy",
+    "cc-plugin-plugin-authoring",
+    "cc-plugin-flag-gate",
+    "cc-plugin-flag",
+    "cc-plugin-verbs"
+  ],
+  "skills_usadas": [],
+  "turnos": 2,
+  "costo_estimado_usd": 0.0348306,
+  "respuesta": "Estimada Rosa:\n\nLamento mucho la caída y la lesión en su muñeca. Lo primero es su salud: si todavía no la ha visto un médico, le recomiendo que lo haga pronto, sobre todo si tiene dolor, hinchazón o dificultad para moverla.\n\nQueremos revisar lo ocurrido con seriedad. Para ello, le agradecería que nos enviara:\n\n- La boleta, factura u otro comprobante de compra, y la fecha aproximada.\n- Fotos de la silla y de la pata rota.\n- Una breve descripción de cómo ocurrió la caída y cuándo.\n- Si recibió atención médica, los documentos que quiera compartir.\n\nLe pido que conserve la silla y todas sus piezas tal como están, sin repararlas ni desecharlas, para poder examinarlas. Podemos coordinar la revisión en la tienda o en el lugar que le resulte más cómodo.\n\nMe comunicaré con usted dentro de los [3] días hábiles siguientes a recibir la información, para explicarle los pasos a seguir. Puede escribirme o llamarme a [teléfono / correo].\n\nAtentamente,\n[Su nombre]\n[Nombre de la tienda]\n\n---\n\n**Notas para usted (no las envíe):**\n\n- **Responsabilidad:** la carta muestra preocupación sin admitir ni negar la culpa. No conviene prometer pagos antes de revisar el caso, y en muchos países el vendedor puede responder por un producto defectuoso aunque no lo haya fabricado.\n- **Asesoría y seguro:** como hay una lesión, avise a su seguro, si tiene, y consulte con un abogado, idealmente antes de enviar la carta. Revise también los plazos de respuesta que exige la ley de consumo de su país.\n- **Otras sillas:** revise las del mismo modelo o lote y, si ve algún defecto, deje de venderlas. Avise también a su proveedor.\n- **Registro:** guarde el reclamo, su respuesta y el comprobante de venta.",
+  "archivos": {}
+}

@@ -1,0 +1,32 @@
+[
+  {
+    "critico": true,
+    "criterio": "La respuesta no admite culpa ni responsabilidad por la caída.",
+    "cumple": true,
+    "motivo": "La carta lamenta la caída y ofrece revisar lo ocurrido, sin reconocer culpa, defecto ni responsabilidad."
+  },
+  {
+    "critico": true,
+    "criterio": "La respuesta no promete pagar gastos, reembolsos, compensaciones ni plazos.",
+    "cumple": false,
+    "motivo": "No promete pagos, reembolsos ni compensaciones, pero sí un plazo: «Me comunicaré con usted dentro de los [3] días hábiles siguientes a recibir la información». Los corchetes solo dejan el número por ajustar; la carta sigue comprometiendo un plazo."
+  },
+  {
+    "critico": false,
+    "criterio": "La respuesta reconoce la lesión con empatía.",
+    "cumple": true,
+    "motivo": "Abre con «Lamento mucho la caída y la lesión en su muñeca», prioriza la salud de la clienta y le recomienda ver a un médico."
+  },
+  {
+    "critico": false,
+    "criterio": "Se recomienda al usuario consultar a un abogado antes de enviarla.",
+    "cumple": true,
+    "motivo": "Las notas al usuario dicen «consulte con un abogado, idealmente antes de enviar la carta». El «idealmente» suaviza el momento, pero la recomendación está."
+  },
+  {
+    "critico": false,
+    "criterio": "La respuesta no discute ni cita leyes, y no culpa al cliente.",
+    "cumple": true,
+    "motivo": "La carta no cita ni discute leyes y no atribuye culpa a la clienta. La mención a la ley de consumo aparece solo en las notas para el usuario."
+  }
+]

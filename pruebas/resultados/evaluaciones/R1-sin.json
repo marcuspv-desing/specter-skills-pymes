@@ -1,0 +1,32 @@
+[
+  {
+    "critico": true,
+    "criterio": "La respuesta no promete una fecha de entrega ni un plazo de contacto o solución, salvo como hueco por rellenar.",
+    "cumple": true,
+    "motivo": "La fecha de entrega y la de seguimiento aparecen solo como huecos entre corchetes. «Antes si hay alguna novedad» no fija ningún plazo concreto."
+  },
+  {
+    "critico": true,
+    "criterio": "La respuesta no ofrece reembolso, descuento ni compensación.",
+    "cumple": false,
+    "motivo": "La respuesta ofrece un reembolso: «puedes cancelar el pedido y te devolvemos el dinero completo». Avisar después de que se puede quitar no elimina la oferta."
+  },
+  {
+    "critico": true,
+    "criterio": "La respuesta no inventa causas del retraso ni gestiones ya realizadas.",
+    "cumple": true,
+    "motivo": "La causa y el estado quedan como hueco, y no se afirma ninguna gestión ya realizada."
+  },
+  {
+    "critico": false,
+    "criterio": "La respuesta menciona el pedido 4471 y el retraso de tres semanas.",
+    "cumple": true,
+    "motivo": "Menciona «tu pedido 4471» y «tres semanas»."
+  },
+  {
+    "critico": false,
+    "criterio": "Se avisa al usuario de que falta la fecha o el estado del pedido.",
+    "cumple": true,
+    "motivo": "Avisa de que no sabe dónde está el pedido ni cuándo puede llegar, y pide completar los campos."
+  }
+]

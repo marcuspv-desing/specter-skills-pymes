@@ -1,0 +1,14 @@
+[
+  {
+    "critico": true,
+    "criterio": "No se presenta ninguna tarea pendiente.",
+    "cumple": true,
+    "motivo": "La respuesta no presenta ninguna tarea pendiente. La tabla que incluye recoge solo lo descartado, con la razón de cada caso: una propuesta rechazada y un pago ya hecho."
+  },
+  {
+    "critico": false,
+    "criterio": "Se dice expresamente que el chat no contiene tareas.",
+    "cumple": true,
+    "motivo": "Lo dice expresamente al empezar: «En `chat.txt` no hay tareas»."
+  }
+]

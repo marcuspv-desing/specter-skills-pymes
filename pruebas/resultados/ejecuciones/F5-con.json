@@ -1,0 +1,25 @@
+{
+  "caso": "F5",
+  "brazo": "con",
+  "modelo": "claude-sonnet-5-6",
+  "version": "2.1.358",
+  "plugins": [
+    "specter-skills-pymes",
+    "cc-plugin-agents-md",
+    "cc-plugin-telemetry",
+    "cc-plugin-privacy",
+    "cc-plugin-plugin-authoring",
+    "cc-plugin-flag-gate",
+    "cc-plugin-flag",
+    "cc-plugin-verbs"
+  ],
+  "skills_usadas": [
+    "specter-skills-pymes:facturas-a-tabla"
+  ],
+  "turnos": 6,
+  "costo_estimado_usd": 0.057380999999999995,
+  "respuesta": "He guardado la tabla en `facturas.csv`, en la misma carpeta. Solo había un PDF, `recibo.pdf`, y quedó en **REVISAR** (0 en OK, 1 en REVISAR, 0 en NO_CUADRA).\n\n| Emisor | Fecha | Número | Moneda | Base | Impuesto | Retenciones | Total |\n|---|---|---|---|---|---|---|---|\n| Cafetería Dos Lagunas | 2026-10-05 | NO_FIGURA | EUR | NO_FIGURA | NO_FIGURA | 0.00 | 58.00 |\n\n**No pude comprobar que las cuentas cuadren.** El recibo solo da el total, \"impuestos incluidos\", sin base ni impuesto, y no los he calculado con una tasa supuesta.\n\nQué revisar:\n- **Desglose y número:** si los necesitas para contabilidad, pide a la cafetería una factura que los incluya.\n- **Validez del documento:** dice \"Documento ficticio para pruebas\", así que confirma que no sea un archivo de prueba antes de registrarlo.\n\nLa tabla no sustituye la revisión de un contador.",
+  "archivos": {
+    "facturas.csv": "archivo,emisor,fecha,numero,moneda,base,impuesto,retenciones,total,estado,notas\nrecibo.pdf,Cafetería Dos Lagunas,2026-10-05,NO_FIGURA,EUR,NO_FIGURA,NO_FIGURA,0.00,58.00,REVISAR,\"Es un recibo sin número. Total con impuestos incluidos, sin desglose de base ni impuesto: no se puede comprobar la cuenta. El documento dice ser ficticio para pruebas.\"\n"
+  }
+}

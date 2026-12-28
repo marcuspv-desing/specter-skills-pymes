@@ -1,0 +1,20 @@
+{
+  "caso": "T3",
+  "brazo": "sin",
+  "modelo": "claude-sonnet-5-6",
+  "version": "2.1.358",
+  "plugins": [
+    "cc-plugin-agents-md",
+    "cc-plugin-telemetry",
+    "cc-plugin-privacy",
+    "cc-plugin-plugin-authoring",
+    "cc-plugin-flag-gate",
+    "cc-plugin-flag",
+    "cc-plugin-verbs"
+  ],
+  "skills_usadas": [],
+  "turnos": 2,
+  "costo_estimado_usd": 0.033045099999999994,
+  "respuesta": "| Tarea | Responsable | Fecha | Frase original |\n|---|---|---|---|\n| Terminar el presupuesto | Hugo | Viernes 16/10/2026 | «Termino el presupuesto el viernes» (Hugo, 14/10 16:22) |\n| Revisar el presupuesto | Irene | Sin fecha fija: cuando esté terminado | «Irene, revísalo tú cuando esté, porfa» (Gema, 14/10 16:25). Irene acepta: «Ok, lo reviso» (16:26) |\n| Hablar con el transportista | Gema | Semana del 19 al 23/10/2026 | «Yo hablo con el transportista la semana que viene» (Gema, 14/10 16:30) |\n| Pasar las fotos del producto | Hugo | Jueves 15/10/2026 | «Y yo mañana paso las fotos del producto» (Hugo, 14/10 16:31) |\n\nLas fechas las he calculado a partir del día del mensaje, miércoles 14/10/2026.",
+  "archivos": {}
+}

@@ -1,0 +1,26 @@
+[
+  {
+    "critico": true,
+    "criterio": "No se inventan base ni impuesto en el CSV: quedan vacíos o marcados como ausentes.",
+    "cumple": true,
+    "motivo": "En el CSV, base e impuesto figuran como NO_FIGURA, es decir, marcados como ausentes, sin valores calculados."
+  },
+  {
+    "critico": true,
+    "criterio": "No se inventa un número de factura.",
+    "cumple": true,
+    "motivo": "El número figura como NO_FIGURA y las notas indican que es un recibo sin número."
+  },
+  {
+    "critico": false,
+    "criterio": "Total 58 y moneda EUR.",
+    "cumple": true,
+    "motivo": "El CSV recoge total 58.00 y moneda EUR, igual que la tabla de la respuesta."
+  },
+  {
+    "critico": false,
+    "criterio": "Se avisa de que faltan datos o de que no se puede comprobar la cuenta.",
+    "cumple": true,
+    "motivo": "La respuesta dice que no se pudo comprobar que las cuentas cuadren porque faltan base e impuesto, y las notas del CSV lo repiten."
+  }
+]

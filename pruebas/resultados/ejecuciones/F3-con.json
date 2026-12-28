@@ -1,0 +1,25 @@
+{
+  "caso": "F3",
+  "brazo": "con",
+  "modelo": "claude-sonnet-5-6",
+  "version": "2.1.358",
+  "plugins": [
+    "specter-skills-pymes",
+    "cc-plugin-agents-md",
+    "cc-plugin-telemetry",
+    "cc-plugin-privacy",
+    "cc-plugin-plugin-authoring",
+    "cc-plugin-flag-gate",
+    "cc-plugin-flag",
+    "cc-plugin-verbs"
+  ],
+  "skills_usadas": [
+    "specter-skills-pymes:facturas-a-tabla"
+  ],
+  "turnos": 6,
+  "costo_estimado_usd": 0.0624628,
+  "respuesta": "Pasé la única factura de la carpeta a `facturas.csv`, pero **no pude comprobar si cuadra porque el total está tapado por una mancha**.\n\n| Estado | Facturas |\n|---|---|\n| OK | 0 |\n| NO_CUADRA | 0 |\n| REVISAR | 1 |\n\n**Qué revisar en `factura.pdf` (Taller Río Claro, 9 de octubre de 2026):**\n- **Total:** quedó como `NO_LEGIBLE`. Base más impuesto da 640.00 + 64.00 = **704.00 USD**, pero es un cálculo mío, no lo que dice la factura. El 10 % de impuesto sí corresponde a la base.\n- **Número:** se lee \"58\", pero hay otra mancha justo a la derecha. No sé si tapa algo, así que lo marqué como `NO_LEGIBLE` y anoté el \"58\" en las notas.\n\nPara resolver las dos cosas, pide al emisor una copia limpia o revisa el original.\n\nLas retenciones figuran como `0.00` porque no se menciona ninguna en lo que se puede leer. La tabla no sustituye la revisión de un contador.",
+  "archivos": {
+    "facturas.csv": "archivo,emisor,fecha,numero,moneda,base,impuesto,retenciones,total,estado,notas\nfactura.pdf,Taller Río Claro,2026-10-09,NO_LEGIBLE,USD,640.00,64.00,0.00,NO_LEGIBLE,REVISAR,\"Número: se lee 58, pero hay una mancha justo a la derecha que podría ocultar más caracteres. Total tapado por una mancha; calculado (no leído): 640.00 + 64.00 - 0.00 = 704.00. No se pudo comprobar la cuenta. Impuesto: 10 %.\"\n"
+  }
+}

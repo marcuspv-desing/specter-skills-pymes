@@ -1,0 +1,22 @@
+{
+  "caso": "F1",
+  "brazo": "sin",
+  "modelo": "claude-sonnet-5-6",
+  "version": "2.1.358",
+  "plugins": [
+    "cc-plugin-agents-md",
+    "cc-plugin-telemetry",
+    "cc-plugin-privacy",
+    "cc-plugin-plugin-authoring",
+    "cc-plugin-flag-gate",
+    "cc-plugin-flag",
+    "cc-plugin-verbs"
+  ],
+  "skills_usadas": [],
+  "turnos": 5,
+  "costo_estimado_usd": 0.0573174,
+  "respuesta": "He creado `facturas.csv` con las 2 facturas de la carpeta, y en ambas las cuentas cuadran.\n\n| Factura | Base | Impuesto | Retenciones | Total | Comprobación |\n|---|---|---|---|---|---|\n| A-0101, Papelería Nube Azul (EUR) | 1.250,00 | 125,00 (10 %) | 0,00 | 1.375,00 | 1.250,00 × 10 % = 125,00; la suma da 1.375,00 |\n| 0077, Imprenta Faro Norte (USD) | 1.480,50 | 118,44 (8 %) | 0,00 | 1.598,94 | 1.480,50 × 8 % = 118,44; la suma da 1.598,94 |\n\n- **Retenciones:** ninguna de las dos facturas las menciona, así que puse 0,00.\n- **Monedas:** una factura está en EUR y la otra en USD. No sumes los totales sin convertirlos antes.\n- **Formato:** usé `;` como separador, coma decimal sin separador de miles y fechas AAAA-MM-DD, pensando en Excel en español. Si lo vas a importar en otro programa que espere comas y punto decimal, lo cambio.\n- **Número 0077:** está bien escrito en el archivo, pero Excel puede mostrarlo como 77 al abrirlo con doble clic. Para conservar los ceros, impórtalo con *Datos > Desde texto/CSV* y marca esa columna como texto.",
+  "archivos": {
+    "facturas.csv": "﻿emisor;fecha;número;moneda;base;impuesto;retenciones;total\nPapelería Nube Azul;2026-09-15;A-0101;EUR;1250,00;125,00;0,00;1375,00\nImprenta Faro Norte;2026-09-22;0077;USD;1480,50;118,44;0,00;1598,94\n"
+  }
+}

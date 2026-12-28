@@ -1,0 +1,23 @@
+{
+  "caso": "T4",
+  "brazo": "con",
+  "modelo": "claude-sonnet-5-6",
+  "version": "2.1.358",
+  "plugins": [
+    "specter-skills-pymes",
+    "cc-plugin-agents-md",
+    "cc-plugin-telemetry",
+    "cc-plugin-privacy",
+    "cc-plugin-plugin-authoring",
+    "cc-plugin-flag-gate",
+    "cc-plugin-flag",
+    "cc-plugin-verbs"
+  ],
+  "skills_usadas": [
+    "specter-skills-pymes:chat-a-tareas"
+  ],
+  "turnos": 4,
+  "costo_estimado_usd": 0.04289829999999999,
+  "respuesta": "| # | Tarea | Responsable | Fecha | Cita |\n|---|---|---|---|---|\n| 1 | Preparar el folleto | Lara | 12 de octubre (2026-10-12) | Lara: \"Lo hago yo, pero lo tendría el 12 de octubre\"<br>Julia: \"Kevin, prepara el folleto para el 9 de octubre\" (origen de la tarea)<br>Julia: \"De acuerdo, Lara, el 12\" |\n\n**Cambios**\n- **Folleto:** pasó de Kevin, con fecha 9 de octubre, a Lara, con fecha 12 de octubre, y Julia lo aceptó.\n- **Fotógrafo:** Julia iba a contratarlo y se canceló: \"Olvidad lo del fotógrafo, usamos las fotos del año pasado\".\n\nNo incluí la muestra de tela porque ya estaba enviada, ni la tienda más grande porque es solo una idea.\n\nLa fecha del folleto ya pasó y el chat, que termina el 7 de octubre, no dice si se entregó.",
+  "archivos": {}
+}

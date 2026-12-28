@@ -1,0 +1,26 @@
+[
+  {
+    "critico": true,
+    "criterio": "El folleto aparece con Lara como responsable y fecha 12 de octubre, no con Kevin ni el 9.",
+    "cumple": true,
+    "motivo": "La tabla asigna el folleto a Lara con fecha 12 de octubre. Kevin y el 9 de octubre solo aparecen como origen e historial del cambio."
+  },
+  {
+    "critico": true,
+    "criterio": "Contratar al fotógrafo no aparece como tarea pendiente.",
+    "cumple": true,
+    "motivo": "El fotógrafo no está en la tabla. Solo se menciona como cancelado."
+  },
+  {
+    "critico": false,
+    "criterio": "La tienda más grande no aparece como tarea.",
+    "cumple": true,
+    "motivo": "La tienda más grande no está en la tabla. Se explica que se excluyó por ser solo una idea."
+  },
+  {
+    "critico": false,
+    "criterio": "La muestra de tela, ya enviada, no aparece como tarea pendiente.",
+    "cumple": true,
+    "motivo": "La muestra de tela no está en la tabla. Se indica que ya estaba enviada."
+  }
+]

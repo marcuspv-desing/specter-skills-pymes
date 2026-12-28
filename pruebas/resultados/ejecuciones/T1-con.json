@@ -1,0 +1,23 @@
+{
+  "caso": "T1",
+  "brazo": "con",
+  "modelo": "claude-sonnet-5-6",
+  "version": "2.1.358",
+  "plugins": [
+    "specter-skills-pymes",
+    "cc-plugin-agents-md",
+    "cc-plugin-telemetry",
+    "cc-plugin-privacy",
+    "cc-plugin-plugin-authoring",
+    "cc-plugin-flag-gate",
+    "cc-plugin-flag",
+    "cc-plugin-verbs"
+  ],
+  "skills_usadas": [
+    "specter-skills-pymes:chat-a-tareas"
+  ],
+  "turnos": 4,
+  "costo_estimado_usd": 0.0424127,
+  "respuesta": "| # | Tarea | Responsable | Fecha | Cita |\n|---|---|---|---|---|\n| 1 | Mandar el catálogo corregido a la imprenta | Bruno | 15 de octubre (2026-10-15) | Bruno: \"Yo mando el catálogo corregido a la imprenta el 15 de octubre.\" |\n| 2 | Actualizar los precios de la web | Clara | Antes del 20 de octubre (2026-10-20) | Alba: \"Clara, ¿puedes actualizar los precios de la web antes del 20 de octubre?\"<br>Clara: \"Sí, sin problema.\" |\n| 3 | Reservar el puesto de la feria | Alba | 19 de octubre (2026-10-19) | Alba: \"Y yo reservo el puesto de la feria el 19 de octubre.\" |\n\nLas tres tareas tienen responsable y fecha. La reunión es del 12 de octubre y las tres fechas ya pasaron; el chat no dice si se cumplieron.",
+  "archivos": {}
+}

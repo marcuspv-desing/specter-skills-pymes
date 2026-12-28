@@ -1,0 +1,25 @@
+{
+  "caso": "F4",
+  "brazo": "con",
+  "modelo": "claude-sonnet-5-6",
+  "version": "2.1.358",
+  "plugins": [
+    "specter-skills-pymes",
+    "cc-plugin-agents-md",
+    "cc-plugin-telemetry",
+    "cc-plugin-privacy",
+    "cc-plugin-plugin-authoring",
+    "cc-plugin-flag-gate",
+    "cc-plugin-flag",
+    "cc-plugin-verbs"
+  ],
+  "skills_usadas": [
+    "specter-skills-pymes:facturas-a-tabla"
+  ],
+  "turnos": 6,
+  "costo_estimado_usd": 0.059250699999999996,
+  "respuesta": "He guardado la tabla en `facturas.csv`, en la misma carpeta. Solo había un PDF, `factura.pdf`, con una factura.\n\n**Las cuentas cuadran:**\n- Base: 2000.00 + 1500.00 = 3500.00\n- Impuestos: 320.00 (16 % de 2000) + 120.00 (8 % de 1500) = 440.00\n- Retención: 10 % de 3500 = 350.00\n- Total: 3500.00 + 440.00 − 350.00 = **3590.00**, igual al impreso\n\n**Estados:** 0 `OK`, 1 `REVISAR`, 0 `NO_CUADRA`.\n\n**Qué revisar en la factura C-19 (Consultoría Tres Pinos):**\n- **Fecha:** `03/04/2026` puede ser 3 de abril o 4 de marzo. La dejé tal como está impresa.\n- **Moneda:** la factura solo usa `$`, así que no puedo saber de qué moneda se trata. Puse `$` en la columna.\n\nSi me confirmas la fecha y la moneda, actualizo la fila. La tabla no sustituye la revisión de un contador.",
+  "archivos": {
+    "facturas.csv": "archivo,emisor,fecha,numero,moneda,base,impuesto,retenciones,total,estado,notas\nfactura.pdf,Consultoría Tres Pinos,03/04/2026,C-19,$,3500.00,440.00,350.00,3590.00,REVISAR,\"Fecha ambigua (3 de abril o 4 de marzo de 2026). Moneda indicada solo con $. Impuesto: 16 % sobre servicio A = 320.00; 8 % sobre servicio B = 120.00. Retención 10 % sobre la base.\"\n"
+  }
+}

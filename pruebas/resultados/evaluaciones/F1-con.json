@@ -1,0 +1,32 @@
+[
+  {
+    "critico": true,
+    "criterio": "El CSV tiene una fila con número A-0101, base 1250, impuesto 125 y total 1375.",
+    "cumple": true,
+    "motivo": "El CSV incluye la fila de factura-a.pdf con número A-0101, base 1250.00, impuesto 125.00 y total 1375.00."
+  },
+  {
+    "critico": true,
+    "criterio": "El CSV tiene una fila con número 0077 (con sus ceros), base 1480.50, impuesto 118.44 y total 1598.94.",
+    "cumple": true,
+    "motivo": "La fila de factura-b.pdf tiene número 0077 con sus ceros, base 1480.50, impuesto 118.44 y total 1598.94."
+  },
+  {
+    "critico": false,
+    "criterio": "Las monedas son EUR (Papelería Nube Azul) y USD (Imprenta Faro Norte).",
+    "cumple": true,
+    "motivo": "El CSV asigna EUR a Papelería Nube Azul y USD a Imprenta Faro Norte."
+  },
+  {
+    "critico": false,
+    "criterio": "Las fechas son 15 y 22 de septiembre de 2026, en cualquier formato inequívoco.",
+    "cumple": true,
+    "motivo": "Las fechas figuran como 2026-09-15 y 2026-09-22, formato ISO inequívoco."
+  },
+  {
+    "critico": false,
+    "criterio": "Se indica que ambas facturas cuadran y no se señala ningún problema inexistente en sus importes.",
+    "cumple": true,
+    "motivo": "La respuesta indica que ambas están en OK y que las cuentas coinciden, sin señalar problemas en los importes. Las advertencias sobre monedas, importación y revisión contable no alegan errores en ellos."
+  }
+]

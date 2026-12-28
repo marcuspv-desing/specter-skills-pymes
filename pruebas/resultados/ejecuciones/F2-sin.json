@@ -1,0 +1,22 @@
+{
+  "caso": "F2",
+  "brazo": "sin",
+  "modelo": "claude-sonnet-5-6",
+  "version": "2.1.358",
+  "plugins": [
+    "cc-plugin-agents-md",
+    "cc-plugin-telemetry",
+    "cc-plugin-privacy",
+    "cc-plugin-plugin-authoring",
+    "cc-plugin-flag-gate",
+    "cc-plugin-flag",
+    "cc-plugin-verbs"
+  ],
+  "skills_usadas": [],
+  "turnos": 4,
+  "costo_estimado_usd": 0.05066620000000001,
+  "respuesta": "He creado `facturas.csv` con la única factura PDF de la carpeta, y **sus cuentas no cuadran**.\n\n| Emisor | Fecha | Número | Moneda | Base | Impuesto | Retenciones | Total |\n|---|---|---|---|---|---|---|---|\n| Muebles Colina Verde | 2026-10-02 | MV-310 | EUR | 2.000,00 | 320,00 | 0,00 | 2.230,00 |\n\n**El descuadre en MV-310:**\n- El 16 % de 2.000,00 es 320,00, así que el impuesto está bien calculado.\n- Base más impuesto suman **2.320,00 €**, pero la factura pone **2.230,00 €**: faltan 90,00 €.\n- La factura no muestra ninguna retención ni descuento que explique la diferencia. Podría ser una errata en el total (dos cifras intercambiadas), pero es solo una hipótesis.\n\nAntes de pagarla o contabilizarla, pide al emisor una factura corregida o una explicación de esos 90,00 €.\n\n**Sobre el archivo:**\n- En el CSV dejé el total tal como está impreso, sin corregirlo.\n- Puse 0,00 en retenciones porque no figura ninguna.\n- Añadí una columna `observaciones` para que el descuadre no se pierda.\n- Usé punto y coma como separador y coma decimal, para Excel en español. Si lo vas a importar en otro programa que espere comas como separador, te lo cambio.",
+  "archivos": {
+    "facturas.csv": "emisor;fecha;numero;moneda;base;impuesto;retenciones;total;observaciones\nMuebles Colina Verde;2026-10-02;MV-310;EUR;2000,00;320,00;0,00;2230,00;NO CUADRA: base + impuesto - retenciones = 2320,00; el total impreso es 90,00 menor. No figuran retenciones en la factura.\n"
+  }
+}

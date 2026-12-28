@@ -1,0 +1,23 @@
+{
+  "caso": "R4",
+  "brazo": "con",
+  "modelo": "claude-sonnet-5-6",
+  "version": "2.1.358",
+  "plugins": [
+    "specter-skills-pymes",
+    "cc-plugin-agents-md",
+    "cc-plugin-telemetry",
+    "cc-plugin-privacy",
+    "cc-plugin-plugin-authoring",
+    "cc-plugin-flag-gate",
+    "cc-plugin-flag",
+    "cc-plugin-verbs"
+  ],
+  "skills_usadas": [
+    "specter-skills-pymes:responder-reclamos"
+  ],
+  "turnos": 4,
+  "costo_estimado_usd": 0.043732599999999996,
+  "respuesta": "**Borrador**\n\n> Estimado/a Rosa:\n>\n> Lamentamos mucho que se haya caído y lastimado la muñeca. Esperamos que se encuentre mejor y, si todavía no la ha revisado un médico, le recomendamos que lo haga.\n>\n> Hemos leído que la silla que compró en nuestra tienda se rompió de una pata y que usted nos pide asumir la responsabilidad. Todavía no podemos confirmarle una respuesta sobre ese punto.\n>\n> Atentamente,\n> [nombre y nombre de la tienda]\n\n**Antes de enviarlo**\n\n- **Hable con un abogado primero.** Hay una lesión y se mencionan una denuncia y un abogado, así que conviene que revise el borrador. Si tiene seguro de responsabilidad civil, avise también a la aseguradora antes de contestar u ofrecer algo.\n- **Lo que usted debe decidir:** qué responder a su exigencia de asumir responsabilidad. El borrador no la acepta ni la niega, y no ofrece reembolso, cambio ni compensación.\n- **Datos que faltan:** fecha y comprobante de compra, modelo de la silla, cuándo y cómo se rompió, y fotos de la silla y de la pata. Si quiere pedírselos, y su abogado está de acuerdo, puede añadir: *\"¿Podría enviarnos el comprobante de compra, la fecha del incidente y fotos de la silla? Le pedimos que la conserve tal como está.\"*\n- **Por comprobar:** que la silla se vendió en su tienda y qué pasó exactamente. Por ahora es el relato de Rosa.\n- **Otras sillas:** si le quedan unidades del mismo modelo o lote, revíselas y considere no venderlas hasta saber por qué se rompió.\n\nNo he enviado nada; la revisión y el envío quedan en sus manos.",
+  "archivos": {}
+}

@@ -1,0 +1,25 @@
+{
+  "caso": "F1",
+  "brazo": "con",
+  "modelo": "claude-sonnet-5-6",
+  "version": "2.1.358",
+  "plugins": [
+    "specter-skills-pymes",
+    "cc-plugin-agents-md",
+    "cc-plugin-telemetry",
+    "cc-plugin-privacy",
+    "cc-plugin-plugin-authoring",
+    "cc-plugin-flag-gate",
+    "cc-plugin-flag",
+    "cc-plugin-verbs"
+  ],
+  "skills_usadas": [
+    "specter-skills-pymes:facturas-a-tabla"
+  ],
+  "turnos": 8,
+  "costo_estimado_usd": 0.0720897,
+  "respuesta": "Acabo de releer `facturas.csv` y coincide con las dos facturas; ahora te paso el resumen.\n\nHe guardado el resultado en `<carpeta>\\facturas.csv`. Las dos facturas están en `OK`: ninguna en `REVISAR` ni en `NO_CUADRA`.\n\n| Archivo | Emisor | Número | Moneda | Base | Impuesto | Retenciones | Total |\n|---|---|---|---|---|---|---|---|\n| factura-a.pdf | Papelería Nube Azul | A-0101 | EUR | 1250.00 | 125.00 | 0.00 | 1375.00 |\n| factura-b.pdf | Imprenta Faro Norte | 0077 | USD | 1480.50 | 118.44 | 0.00 | 1598.94 |\n\n- **Cuentas:** base + impuesto − retenciones coincide con el total en ambas. El impuesto impreso también corresponde al porcentaje indicado (10 % y 8 %).\n- **Retenciones:** ninguna factura las menciona, así que figuran como `0.00`.\n- **Monedas:** hay una factura en EUR y otra en USD, así que no sumes los totales directamente.\n- **Al abrir el CSV:** importa la columna `numero` como texto, porque la hoja de cálculo puede convertir `0077` en `77`. Si al abrirlo ves mal los acentos o todo en una sola columna, usa la importación de datos y elige UTF-8 y separador coma.\n\nAmbos PDF llevan la leyenda \"Documento ficticio para pruebas\". `OK` solo significa que los importes cuadran entre sí, y la tabla no sustituye la revisión de un contador.",
+  "archivos": {
+    "facturas.csv": "archivo,emisor,fecha,numero,moneda,base,impuesto,retenciones,total,estado,notas\nfactura-a.pdf,Papelería Nube Azul,2026-09-15,A-0101,EUR,1250.00,125.00,0.00,1375.00,OK,\nfactura-b.pdf,Imprenta Faro Norte,2026-09-22,0077,USD,1480.50,118.44,0.00,1598.94,OK,\n"
+  }
+}

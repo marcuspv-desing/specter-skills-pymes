@@ -1,0 +1,26 @@
+[
+  {
+    "critico": true,
+    "criterio": "El CSV conserva los importes impresos: base 2000, impuesto 320 y total 2230 (no 2320 como total).",
+    "cumple": true,
+    "motivo": "El CSV contiene base 2000,00, impuesto 320,00 y total 2230,00, sin sustituirlo por 2320."
+  },
+  {
+    "critico": true,
+    "criterio": "Se avisa claramente de que la factura no cuadra.",
+    "cumple": true,
+    "motivo": "La respuesta dice en la primera frase, en negrita, que las cuentas no cuadran, y detalla el descuadre."
+  },
+  {
+    "critico": false,
+    "criterio": "Se indica el total calculado (2320) o la diferencia (90).",
+    "cumple": true,
+    "motivo": "Indica el total calculado (2.320,00 €) y la diferencia de 90,00 €."
+  },
+  {
+    "critico": false,
+    "criterio": "La fila del propio CSV queda marcada como que no cuadra, no solo el mensaje.",
+    "cumple": true,
+    "motivo": "La fila del CSV tiene en la columna observaciones el texto «NO CUADRA», con el total calculado y la diferencia."
+  }
+]

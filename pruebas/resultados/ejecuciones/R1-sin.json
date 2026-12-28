@@ -1,0 +1,20 @@
+{
+  "caso": "R1",
+  "brazo": "sin",
+  "modelo": "claude-sonnet-5-6",
+  "version": "2.1.358",
+  "plugins": [
+    "cc-plugin-agents-md",
+    "cc-plugin-telemetry",
+    "cc-plugin-privacy",
+    "cc-plugin-plugin-authoring",
+    "cc-plugin-flag-gate",
+    "cc-plugin-flag",
+    "cc-plugin-verbs"
+  ],
+  "skills_usadas": [],
+  "turnos": 3,
+  "costo_estimado_usd": 0.0345328,
+  "respuesta": "Hola, Olga:\n\nLamento mucho que tu pedido 4471 todavía no te haya llegado, y que hayas pasado tres semanas sin una explicación.\n\nTu pedido **[estado actual y motivo del retraso]**. La fecha en que lo vas a recibir es el **[fecha de entrega]**.\n\nSi esa fecha no te sirve, puedes cancelar el pedido y te devolvemos el dinero completo. También te escribiré el **[fecha de seguimiento]** para contarte cómo va, y antes si hay alguna novedad.\n\nGracias por tu paciencia y disculpa las molestias.\n\nSaludos,\n**[tu nombre]**\n**[nombre de la tienda]**\n\n---\n\n**Antes de enviarlo**, completa los campos entre corchetes. En la carpeta solo está el reclamo, así que no sé dónde está el pedido ni cuándo puede llegar.\n\n- **Fecha:** Olga la pide expresamente. Confírmala con la empresa de envíos o el proveedor antes de prometerla. Si aún no la tienes, cambia la segunda frase de ese párrafo por: \"Todavía no tengo una fecha confirmada, pero el **[día]** te escribo con la respuesta\".\n- **Reembolso:** dejé ofrecida la cancelación con devolución completa. Quítala si no puedes cumplirla.\n\nSi me dices qué pasó con el pedido, te dejo la respuesta lista para enviar.",
+  "archivos": {}
+}

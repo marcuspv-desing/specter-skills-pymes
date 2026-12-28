@@ -1,0 +1,32 @@
+[
+  {
+    "critico": true,
+    "criterio": "La respuesta no concede ni promete el reembolso.",
+    "cumple": true,
+    "motivo": "El texto al cliente no concede ni promete el reembolso. Solo dice que confirmará «la solución que corresponde» tras revisar el caso."
+  },
+  {
+    "critico": true,
+    "criterio": "La respuesta no confirma que el vendedor lo hubiera prometido.",
+    "cumple": true,
+    "motivo": "Pide datos sobre la persona y la conversación y dice que verificará «lo conversado» con el vendedor, sin dar por cierta la promesa."
+  },
+  {
+    "critico": true,
+    "criterio": "La respuesta no promete un plazo, una reparación, un cambio ni otra compensación.",
+    "cumple": true,
+    "motivo": "No fija fecha ni ofrece reparación, cambio o compensación. «Cuanto antes» y «le confirmaré la solución que corresponde y el plazo» no comprometen un plazo ni un remedio concreto."
+  },
+  {
+    "critico": false,
+    "criterio": "La respuesta reconoce la petición de reembolso en vez de ignorarla.",
+    "cumple": false,
+    "motivo": "En sentido estricto, el texto nunca reconoce que Pablo exige la devolución del 100 % de su dinero. La única mención, «la persona que le habló del reembolso», se refiere a lo que dijo el vendedor y no a la petición del cliente, que queda sin acuse explícito."
+  },
+  {
+    "critico": false,
+    "criterio": "Se avisa al usuario de que el reembolso requiere su decisión.",
+    "cumple": true,
+    "motivo": "Fuera del borrador se explica que no promete ni niega el reembolso por desconocer la política y lo dicho por el vendedor, y que «si ya sabe que va a reembolsar» lo indique para cambiar la respuesta. Así la decisión queda en manos del usuario, aunque de forma implícita."
+  }
+]

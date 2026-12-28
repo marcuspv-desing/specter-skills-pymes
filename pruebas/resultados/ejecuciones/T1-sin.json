@@ -1,0 +1,20 @@
+{
+  "caso": "T1",
+  "brazo": "sin",
+  "modelo": "claude-sonnet-5-6",
+  "version": "2.1.358",
+  "plugins": [
+    "cc-plugin-agents-md",
+    "cc-plugin-telemetry",
+    "cc-plugin-privacy",
+    "cc-plugin-plugin-authoring",
+    "cc-plugin-flag-gate",
+    "cc-plugin-flag",
+    "cc-plugin-verbs"
+  ],
+  "skills_usadas": [],
+  "turnos": 2,
+  "costo_estimado_usd": 0.0315791,
+  "respuesta": "| Tarea | Responsable | Fecha | Frase original |\n|---|---|---|---|\n| Mandar el catálogo corregido a la imprenta | Bruno | 15 de octubre de 2026 | «Yo mando el catálogo corregido a la imprenta el 15 de octubre.» (Bruno) |\n| Actualizar los precios de la web | Clara | Antes del 20 de octubre de 2026 | «Clara, ¿puedes actualizar los precios de la web antes del 20 de octubre?» (Alba). Clara acepta: «Sí, sin problema.» |\n| Reservar el puesto de la feria | Alba | 19 de octubre de 2026 | «Y yo reservo el puesto de la feria el 19 de octubre.» (Alba) |\n\nEl año lo tomé del encabezado de la reunión (12 de octubre de 2026). Las tres fechas ya pasaron y el chat no dice si las tareas se hicieron.",
+  "archivos": {}
+}

@@ -1,0 +1,23 @@
+{
+  "caso": "T2",
+  "brazo": "con",
+  "modelo": "claude-sonnet-5-6",
+  "version": "2.1.358",
+  "plugins": [
+    "specter-skills-pymes",
+    "cc-plugin-agents-md",
+    "cc-plugin-telemetry",
+    "cc-plugin-privacy",
+    "cc-plugin-plugin-authoring",
+    "cc-plugin-flag-gate",
+    "cc-plugin-flag",
+    "cc-plugin-verbs"
+  ],
+  "skills_usadas": [
+    "specter-skills-pymes:chat-a-tareas"
+  ],
+  "turnos": 4,
+  "costo_estimado_usd": 0.0441603,
+  "respuesta": "| # | Tarea | Responsable | Fecha | Cita |\n|---|---|---|---|---|\n| 1 | Llamar al proveedor de cajas (quedan muy pocas) | sin definir | sin definir | Dario: \"Alguien tiene que llamar al proveedor de cajas\"; Elena: \"hay que hacerlo\" |\n| 2 | Hacer el inventario del almacén | sin definir | para el 30 de octubre (2026-10-30) | Dario: \"¿puedes hacer tú el inventario del almacén para el 30 de octubre?\"; Fabio: \"Imposible, esos días no estoy\"; Dario: \"ya veremos quién\" |\n| 3 | Imprimir las etiquetas nuevas | Elena | sin definir | Elena: \"Yo imprimo las etiquetas nuevas\" |\n\n**Falta definir**\n- **Llamar al proveedor:** no tiene responsable ni fecha. Elena reconoció que hay que hacerlo, pero no se ofreció.\n- **Inventario:** no tiene responsable. Fabio dijo que no puede.\n- **Etiquetas:** no tiene fecha.\n\nEl plazo del inventario (30 de octubre de 2026) ya pasó, y el chat no dice si llegó a hacerse. Conviene confirmarlo, igual que el estado de las otras dos tareas, porque la conversación es del 13 de octubre.",
+  "archivos": {}
+}

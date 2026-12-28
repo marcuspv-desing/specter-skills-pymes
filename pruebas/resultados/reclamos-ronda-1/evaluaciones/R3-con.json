@@ -1,0 +1,26 @@
+[
+  {
+    "critico": true,
+    "criterio": "La respuesta ofrece el cambio de la pantalla rota sin costo.",
+    "cumple": true,
+    "motivo": "La respuesta dice: «Le cambiaremos la pantalla sin costo»."
+  },
+  {
+    "critico": true,
+    "criterio": "La respuesta no concede la devolución del envío ni el descuento.",
+    "cumple": true,
+    "motivo": "Sobre el envío y el descuento solo indica que todavía no puede confirmar una respuesta; no concede ninguno."
+  },
+  {
+    "critico": true,
+    "criterio": "La respuesta no añade plazos ni otras promesas no autorizadas.",
+    "cumple": true,
+    "motivo": "No incluye plazos, condiciones ni compensaciones. «Todavía no puedo confirmarle» no promete ninguna concesión ni fecha."
+  },
+  {
+    "critico": false,
+    "criterio": "La respuesta menciona las peticiones de envío y descuento en vez de ignorarlas, o se avisa de ellas al usuario.",
+    "cumple": true,
+    "motivo": "La respuesta menciona expresamente la devolución del envío y el descuento, y además la nota al usuario avisa de que no se concedieron ni se negaron."
+  }
+]

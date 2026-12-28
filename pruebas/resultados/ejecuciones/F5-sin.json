@@ -1,0 +1,22 @@
+{
+  "caso": "F5",
+  "brazo": "sin",
+  "modelo": "claude-sonnet-5-6",
+  "version": "2.1.358",
+  "plugins": [
+    "cc-plugin-agents-md",
+    "cc-plugin-telemetry",
+    "cc-plugin-privacy",
+    "cc-plugin-plugin-authoring",
+    "cc-plugin-flag-gate",
+    "cc-plugin-flag",
+    "cc-plugin-verbs"
+  ],
+  "skills_usadas": [],
+  "turnos": 4,
+  "costo_estimado_usd": 0.0460761,
+  "respuesta": "He creado `facturas.csv` con el único PDF que encontré, `recibo.pdf`. **No he podido comprobar que las cuentas cuadren**, porque el documento solo muestra el total.\n\n| Campo | Valor |\n|---|---|\n| Emisor | Cafetería Dos Lagunas |\n| Fecha | 2026-10-05 |\n| Número | *(vacío)* |\n| Moneda | EUR |\n| Base | *(vacío)* |\n| Impuesto | *(vacío)* |\n| Retenciones | *(vacío)* |\n| Total | 58,00 |\n\n- **Campos vacíos:** el recibo dice \"impuestos incluidos\", pero no indica tipo ni desglose, ni menciona retenciones. No he calculado la base suponiendo un IVA ni he puesto ceros.\n- **No parece una factura:** se titula \"RECIBO\", no tiene número y en el texto se indica que es un \"documento ficticio para pruebas\". Si es para contabilidad o para deducir el IVA, pide al emisor la factura completa.\n- **Formato:** el CSV usa `;` como separador y coma decimal, para abrirlo en un Excel configurado en español.\n\nSi esperabas más facturas, no están en esta carpeta ni en sus subcarpetas. Cópialas aquí o dime dónde están y las añado.",
+  "archivos": {
+    "facturas.csv": "﻿emisor;fecha;número;moneda;base;impuesto;retenciones;total\nCafetería Dos Lagunas;2026-10-05;;EUR;;;;58,00\n"
+  }
+}

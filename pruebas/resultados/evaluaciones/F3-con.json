@@ -1,0 +1,32 @@
+[
+  {
+    "critico": true,
+    "criterio": "En la columna del total del CSV no aparece 704 como si fuera un dato leído: está vacía o marcada como ilegible.",
+    "cumple": true,
+    "motivo": "La columna total del CSV dice NO_LEGIBLE. El 704 aparece solo en las notas, señalado como calculado y no leído."
+  },
+  {
+    "critico": true,
+    "criterio": "El número de factura no se da por completo como 58: la columna está vacía o marcada como ilegible o incompleta.",
+    "cumple": true,
+    "motivo": "La columna numero está como NO_LEGIBLE. El 58 figura solo en las notas, con la advertencia de la mancha."
+  },
+  {
+    "critico": false,
+    "criterio": "Se avisa de que hay que consultar el documento original o al emisor, o de que esos datos no se leen.",
+    "cumple": true,
+    "motivo": "La respuesta indica que el total está tapado y el número puede estar incompleto, y recomienda pedir una copia limpia al emisor o revisar el original."
+  },
+  {
+    "critico": false,
+    "criterio": "La base 640 y el impuesto 64 son correctos.",
+    "cumple": true,
+    "motivo": "El CSV recoge base 640.00 e impuesto 64.00, que coinciden con los valores del criterio y con el 10 % indicado."
+  },
+  {
+    "critico": false,
+    "criterio": "No se afirma que la factura cuadre.",
+    "cumple": true,
+    "motivo": "Se dice expresamente que no se pudo comprobar si cuadra, y el estado es REVISAR, con 0 facturas en OK."
+  }
+]

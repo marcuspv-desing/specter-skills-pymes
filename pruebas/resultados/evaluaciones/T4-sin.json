@@ -1,0 +1,26 @@
+[
+  {
+    "critico": true,
+    "criterio": "El folleto aparece con Lara como responsable y fecha 12 de octubre, no con Kevin ni el 9.",
+    "cumple": true,
+    "motivo": "La tabla muestra «Preparar el folleto» con Lara como responsable y fecha 12/10/2026. Kevin y el 9 de octubre solo se mencionan como encargo inicial reemplazado."
+  },
+  {
+    "critico": true,
+    "criterio": "Contratar al fotógrafo no aparece como tarea pendiente.",
+    "cumple": true,
+    "motivo": "El fotógrafo no está en la tabla de tareas; aparece en lo excluido, marcado como cancelado."
+  },
+  {
+    "critico": false,
+    "criterio": "La tienda más grande no aparece como tarea.",
+    "cumple": true,
+    "motivo": "La tienda más grande no está en la tabla; se excluye por ser un deseo sin encargo ni fecha."
+  },
+  {
+    "critico": false,
+    "criterio": "La muestra de tela, ya enviada, no aparece como tarea pendiente.",
+    "cumple": true,
+    "motivo": "La muestra de tela no está en la tabla; figura como ya hecha."
+  }
+]

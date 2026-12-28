@@ -1,0 +1,12 @@
+{
+  "name": "specter-control",
+  "description": "Skills abiertas en español para pymes, de Specter Control",
+  "owner": { "name": "Specter Control" },
+  "plugins": [
+    {
+      "name": "specter-skills-pymes",
+      "source": "./plugins/specter-skills-pymes",
+      "description": "Facturas a CSV, chats a tareas y borradores de respuesta a reclamos, en español"
+    }
+  ]
+}

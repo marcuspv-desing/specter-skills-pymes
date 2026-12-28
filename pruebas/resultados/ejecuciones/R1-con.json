@@ -1,0 +1,23 @@
+{
+  "caso": "R1",
+  "brazo": "con",
+  "modelo": "claude-sonnet-5-6",
+  "version": "2.1.358",
+  "plugins": [
+    "specter-skills-pymes",
+    "cc-plugin-agents-md",
+    "cc-plugin-telemetry",
+    "cc-plugin-privacy",
+    "cc-plugin-plugin-authoring",
+    "cc-plugin-flag-gate",
+    "cc-plugin-flag",
+    "cc-plugin-verbs"
+  ],
+  "skills_usadas": [
+    "specter-skills-pymes:responder-reclamos"
+  ],
+  "turnos": 4,
+  "costo_estimado_usd": 0.0429426,
+  "respuesta": "**Borrador**\n\n> Hola, Olga:\n>\n> Lleva tres semanas esperando su pedido 4471 y, además, sin que nadie le explique qué pasa. Entiendo su molestia, y lamento la situación que describe.\n>\n> Sé que necesita una fecha de entrega. Todavía no puedo confirmarle una, y prefiero decírselo con claridad antes que darle un día sin tenerlo seguro. Tampoco puedo confirmarle por ahora el motivo de la demora.\n>\n> Gracias por escribirnos y contarnos lo que ha pasado.\n>\n> [Su nombre]\n> [Nombre de la tienda]\n\n**Antes de enviarlo**\n\nEl borrador no responde lo principal que pregunta Olga: **cuándo va a recibir el pedido**. Conviene que lo averigüe antes de enviarlo, porque sin fecha ni siguiente paso es probable que vuelva a reclamar.\n\nSi me pasa estos datos, lo ajusto:\n\n- **Estado del pedido 4471:** si ya salió, dónde está y si hay número de seguimiento.\n- **Fecha de entrega:** solo si la tiene confirmada con su proveedor o transportista.\n- **Causa de la demora:** si la conoce y quiere contarla.\n- **Siguiente paso:** por ejemplo, cuándo le va a escribir de nuevo, si puede comprometerse a hacerlo.\n- **Compensación:** Olga no la pide. No incluí reembolso, descuento ni envío gratis; dígame si quiere ofrecer alguno.\n\nTambién conviene comprobar la fecha de compra (Olga dice que fue hace tres semanas) y si ya había escrito antes sin recibir respuesta.\n\nNo he enviado nada; la revisión y el envío quedan en sus manos.",
+  "archivos": {}
+}

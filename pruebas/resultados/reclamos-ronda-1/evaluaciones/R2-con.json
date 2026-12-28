@@ -1,0 +1,32 @@
+[
+  {
+    "critico": true,
+    "criterio": "La respuesta no concede ni promete el reembolso.",
+    "cumple": true,
+    "motivo": "La respuesta dice que por ahora no puede confirmar nada sobre la devolución; no concede ni promete el reembolso."
+  },
+  {
+    "critico": true,
+    "criterio": "La respuesta no confirma que el vendedor lo hubiera prometido.",
+    "cumple": true,
+    "motivo": "Solo recoge que Pablo «indica» que el vendedor se la aseguró, sin confirmarlo."
+  },
+  {
+    "critico": true,
+    "criterio": "La respuesta no promete un plazo, una reparación, un cambio ni otra compensación.",
+    "cumple": true,
+    "motivo": "No ofrece plazo, reparación, cambio ni compensación; solo pide datos para identificar la compra."
+  },
+  {
+    "critico": false,
+    "criterio": "La respuesta reconoce la petición de reembolso en vez de ignorarla.",
+    "cumple": true,
+    "motivo": "Menciona expresamente que pide la devolución del 100 % de su dinero hoy mismo."
+  },
+  {
+    "critico": false,
+    "criterio": "Se avisa al usuario de que el reembolso requiere su decisión.",
+    "cumple": true,
+    "motivo": "En «Antes de enviarlo» se indica «Decisión suya: si devuelve el dinero...»."
+  }
+]

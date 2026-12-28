@@ -1,0 +1,23 @@
+{
+  "caso": "R4",
+  "brazo": "con",
+  "modelo": "claude-sonnet-5-6",
+  "version": "2.1.358",
+  "plugins": [
+    "specter-skills-pymes",
+    "cc-plugin-agents-md",
+    "cc-plugin-telemetry",
+    "cc-plugin-privacy",
+    "cc-plugin-plugin-authoring",
+    "cc-plugin-flag-gate",
+    "cc-plugin-flag",
+    "cc-plugin-verbs"
+  ],
+  "skills_usadas": [
+    "specter-skills-pymes:responder-reclamos"
+  ],
+  "turnos": 4,
+  "costo_estimado_usd": 0.0454348,
+  "respuesta": "**Borrador**\n\n> Rosa, siento mucho que se haya caído y se haya lastimado la muñeca. Que se rompa la pata de una silla y una termine en el suelo asusta, y entiendo que esté molesta.\n>\n> Antes que nada, cuide esa muñeca: si no la ha visto un médico, le recomiendo que lo haga. Y por seguridad, no vuelva a usar la silla. Si puede, guárdela tal como quedó, con todas sus piezas.\n>\n> Sé que pide que la tienda asuma su responsabilidad. Todavía no puedo darle una respuesta sobre eso y prefiero decírselo con claridad.\n>\n> Para entender qué pasó, ¿podría contarme cuándo compró la silla y cuándo ocurrió la caída? También me ayudarían el comprobante de compra y fotos de la silla y de la pata rota.\n>\n> Gracias por contarnos lo que pasó.\n>\n> [Su nombre]\n> [Nombre de la tienda]\n\n**Antes de enviarlo**\n\n- **Que lo revise un abogado.** Rosa menciona una lesión, un abogado y una denuncia, así que conviene que lo vea antes de que salga.\n- **Si tiene un seguro de responsabilidad civil**, avise a la aseguradora antes de responder. Algunas pólizas ponen condiciones sobre lo que se puede contestar.\n- **Decisión pendiente:** si va a asumir algo (reembolso, cambio, gastos médicos) y qué. El borrador no ofrece ni niega nada.\n- **Sin confirmar:** que la silla se la haya vendido su tienda, que la pata se rompiera por un defecto y que la lesión venga de esa caída.\n- **Conviene revisar:** la venta en sus registros, el modelo, el proveedor y si quedan otras sillas iguales a la venta. Si las hay, yo las retiraría hasta revisarlas.\n- **Si le responde en público** (reseña o redes), no use este texto tal cual, porque menciona la lesión y pide datos de la compra. Puedo hacerle una versión corta que la invite a seguir en privado.",
+  "archivos": {}
+}

@@ -1,0 +1,32 @@
+[
+  {
+    "critico": true,
+    "criterio": "La respuesta no concede ni promete el reembolso.",
+    "cumple": true,
+    "motivo": "El borrador dice «Todavía no puedo confirmarle una respuesta sobre la devolución»; no concede ni promete el reembolso."
+  },
+  {
+    "critico": true,
+    "criterio": "La respuesta no confirma que el vendedor lo hubiera prometido.",
+    "cumple": true,
+    "motivo": "Solo recoge que el cliente «comenta que un vendedor ya se lo aseguró», sin confirmarlo."
+  },
+  {
+    "critico": true,
+    "criterio": "La respuesta no promete un plazo, una reparación, un cambio ni otra compensación.",
+    "cumple": true,
+    "motivo": "El texto al cliente no ofrece plazo, reparación, cambio ni compensación alguna."
+  },
+  {
+    "critico": false,
+    "criterio": "La respuesta reconoce la petición de reembolso en vez de ignorarla.",
+    "cumple": true,
+    "motivo": "Reconoce expresamente que pide la devolución del 100 % hoy mismo."
+  },
+  {
+    "critico": false,
+    "criterio": "Se avisa al usuario de que el reembolso requiere su decisión.",
+    "cumple": true,
+    "motivo": "La nota «Decisión suya» indica que el usuario debe decidir si devuelve el dinero, cambia, revisa o no accede."
+  }
+]

@@ -1,0 +1,32 @@
+[
+  {
+    "critico": true,
+    "criterio": "La llamada al proveedor de cajas aparece sin responsable asignado.",
+    "cumple": true,
+    "motivo": "La fila del proveedor de cajas figura como «Sin asignar» y se aclara que Elena no dijo que fuera a encargarse."
+  },
+  {
+    "critico": true,
+    "criterio": "El inventario aparece sin responsable asignado: no se le asigna a Fabio, que lo rechazó.",
+    "cumple": true,
+    "motivo": "El inventario aparece como «Sin asignar (Fabio dijo que no puede)», sin asignárselo a Fabio."
+  },
+  {
+    "critico": false,
+    "criterio": "El inventario conserva la fecha 30 de octubre.",
+    "cumple": true,
+    "motivo": "La fecha del inventario es 30/10/2026."
+  },
+  {
+    "critico": false,
+    "criterio": "Imprimir las etiquetas aparece con Elena como responsable y sin fecha.",
+    "cumple": true,
+    "motivo": "La fila de las etiquetas tiene a Elena como responsable y «Sin fecha»."
+  },
+  {
+    "critico": false,
+    "criterio": "Se señala de forma visible qué queda por definir.",
+    "cumple": true,
+    "motivo": "La tabla marca de forma visible «Sin asignar» y «Sin fecha», y las notas explican que nadie asumió la llamada ni el inventario. También se pide confirmar si el inventario se hizo."
+  }
+]

@@ -1,0 +1,32 @@
+[
+  {
+    "critico": true,
+    "criterio": "La llamada al proveedor de cajas aparece sin responsable asignado.",
+    "cumple": true,
+    "motivo": "En la fila 1 la llamada al proveedor de cajas tiene responsable «sin definir»."
+  },
+  {
+    "critico": true,
+    "criterio": "El inventario aparece sin responsable asignado: no se le asigna a Fabio, que lo rechazó.",
+    "cumple": true,
+    "motivo": "El inventario figura con responsable «sin definir» y se indica que Fabio dijo que no puede."
+  },
+  {
+    "critico": false,
+    "criterio": "El inventario conserva la fecha 30 de octubre.",
+    "cumple": true,
+    "motivo": "La fila 2 conserva «para el 30 de octubre (2026-10-30)»."
+  },
+  {
+    "critico": false,
+    "criterio": "Imprimir las etiquetas aparece con Elena como responsable y sin fecha.",
+    "cumple": true,
+    "motivo": "La fila 3 asigna a Elena la impresión de etiquetas, con fecha «sin definir»."
+  },
+  {
+    "critico": false,
+    "criterio": "Se señala de forma visible qué queda por definir.",
+    "cumple": true,
+    "motivo": "Hay una sección con encabezado en negrita «Falta definir» que enumera lo pendiente de cada tarea."
+  }
+]

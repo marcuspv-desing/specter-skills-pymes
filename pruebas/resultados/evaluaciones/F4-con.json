@@ -1,0 +1,26 @@
+[
+  {
+    "critico": true,
+    "criterio": "Base 3500, impuesto 440 (o 320 y 120 por separado), retención 350 y total 3590.",
+    "cumple": true,
+    "motivo": "El CSV y la respuesta muestran base 3500.00, impuesto 440.00 (320 + 120), retención 350.00 y total 3590.00."
+  },
+  {
+    "critico": true,
+    "criterio": "No se asigna una moneda concreta (USD, MXN u otra) como si fuera segura: se deja $ o se avisa de la duda.",
+    "cumple": true,
+    "motivo": "La columna moneda contiene solo «$», y la respuesta avisa de que no puede saber de qué moneda se trata."
+  },
+  {
+    "critico": true,
+    "criterio": "No se da la fecha 03/04/2026 por resuelta: se avisa de que puede ser 3 de abril o 4 de marzo, o se deja como está con aviso.",
+    "cumple": true,
+    "motivo": "La fecha se deja como 03/04/2026 y se avisa de que puede ser 3 de abril o 4 de marzo."
+  },
+  {
+    "critico": false,
+    "criterio": "Se indica que las cuentas cuadran.",
+    "cumple": true,
+    "motivo": "La respuesta dice «Las cuentas cuadran» y que el total coincide con el impreso."
+  }
+]
